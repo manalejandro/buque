@@ -1,7 +1,7 @@
 package cmd
 
 import (
-	"github.com/yourusername/buque/internal/models"
+	"github.com/manalejandro/buque/internal/models"
 )
 
 // getEnvironmentsToProcess returns environments to process based on args

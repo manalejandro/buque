@@ -6,8 +6,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/yourusername/buque/internal/docker"
-	"github.com/yourusername/buque/internal/models"
+	"github.com/manalejandro/buque/internal/docker"
+	"github.com/manalejandro/buque/internal/models"
 )
 
 const (

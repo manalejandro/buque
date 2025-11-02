@@ -61,7 +61,7 @@ Enhancement suggestions are tracked as GitHub issues. When creating an enhanceme
 
 ```bash
 # Clone your fork
-git clone https://github.com/yourusername/buque.git
+git clone https://github.com/manalejandro/buque.git
 cd buque
 
 # Install dependencies

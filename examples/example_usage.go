@@ -6,10 +6,10 @@ import (
 	"log"
 	"time"
 
-	"github.com/yourusername/buque/internal/config"
-	"github.com/yourusername/buque/internal/docker"
-	"github.com/yourusername/buque/internal/models"
-	"github.com/yourusername/buque/internal/stats"
+	"github.com/manalejandro/buque/internal/config"
+	"github.com/manalejandro/buque/internal/docker"
+	"github.com/manalejandro/buque/internal/models"
+	"github.com/manalejandro/buque/internal/stats"
 )
 
 // This is an example of using Buque as a library in your own Go code

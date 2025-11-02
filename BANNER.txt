@@ -30,6 +30,6 @@ environments on a single machine with nginx-proxy integration.
   buque stats --continuous      # Monitor containers
 
 📚 Documentation:
-  https://github.com/yourusername/buque
+  https://github.com/manalejandro/buque
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

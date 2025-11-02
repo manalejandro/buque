@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/yourusername/buque/internal/models"
+	"github.com/manalejandro/buque/internal/models"
 )
 
 // ComposeManager manages Docker Compose operations

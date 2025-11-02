@@ -5,8 +5,8 @@ import (
 	"fmt"
 
 	"github.com/spf13/cobra"
-	"github.com/yourusername/buque/internal/docker"
-	"github.com/yourusername/buque/internal/models"
+	"github.com/manalejandro/buque/internal/docker"
+	"github.com/manalejandro/buque/internal/models"
 )
 
 var logsCmd = &cobra.Command{

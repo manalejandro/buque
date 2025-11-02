@@ -5,7 +5,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/yourusername/buque/internal/models"
+	"github.com/manalejandro/buque/internal/models"
 	"gopkg.in/yaml.v3"
 )
 

@@ -5,7 +5,7 @@ import (
 	"fmt"
 
 	"github.com/spf13/cobra"
-	"github.com/yourusername/buque/internal/proxy"
+	"github.com/manalejandro/buque/internal/proxy"
 )
 
 var proxyCmd = &cobra.Command{

@@ -5,7 +5,7 @@ import (
 	"os"
 
 	"github.com/spf13/cobra"
-	"github.com/yourusername/buque/internal/config"
+	"github.com/manalejandro/buque/internal/config"
 )
 
 var (

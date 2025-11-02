@@ -11,7 +11,7 @@ import (
 	"github.com/docker/docker/api/types/container"
 	"github.com/docker/docker/api/types/filters"
 	"github.com/docker/docker/client"
-	"github.com/yourusername/buque/internal/models"
+	"github.com/manalejandro/buque/internal/models"
 )
 
 // Client wraps Docker client operations

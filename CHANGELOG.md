@@ -57,5 +57,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Flexible environment selection
   - Global configuration file support
 
-[Unreleased]: https://github.com/yourusername/buque/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/yourusername/buque/releases/tag/v1.0.0
+[Unreleased]: https://github.com/manalejandro/buque/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/manalejandro/buque/releases/tag/v1.0.0

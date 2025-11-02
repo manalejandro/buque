@@ -208,7 +208,7 @@ buque stats --continuous
 ### As Library
 Developers can import and use internal packages:
 ```go
-import "github.com/yourusername/buque/internal/docker"
+import "github.com/manalejandro/buque/internal/docker"
 
 compose, _ := docker.NewComposeManager()
 compose.Up(ctx, environment, true)

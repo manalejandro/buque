@@ -18,7 +18,7 @@
 ### Install from source
 
 ```bash
-git clone https://github.com/yourusername/buque.git
+git clone https://github.com/manalejandro/buque.git
 cd buque
 make install
 ```

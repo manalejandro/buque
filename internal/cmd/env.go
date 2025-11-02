@@ -8,7 +8,7 @@ import (
 	"time"
 
 	"github.com/spf13/cobra"
-	"github.com/yourusername/buque/internal/models"
+	"github.com/manalejandro/buque/internal/models"
 )
 
 var envCmd = &cobra.Command{

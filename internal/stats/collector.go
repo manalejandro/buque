@@ -6,8 +6,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/yourusername/buque/internal/docker"
-	"github.com/yourusername/buque/internal/models"
+	"github.com/manalejandro/buque/internal/docker"
+	"github.com/manalejandro/buque/internal/models"
 )
 
 // Collector collects and manages container statistics

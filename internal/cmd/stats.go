@@ -8,8 +8,8 @@ import (
 	"time"
 
 	"github.com/spf13/cobra"
-	"github.com/yourusername/buque/internal/models"
-	"github.com/yourusername/buque/internal/stats"
+	"github.com/manalejandro/buque/internal/models"
+	"github.com/manalejandro/buque/internal/stats"
 )
 
 var statsCmd = &cobra.Command{

@@ -1,4 +1,4 @@
-module github.com/yourusername/buque
+module github.com/manalejandro/buque
 
 go 1.21
 
